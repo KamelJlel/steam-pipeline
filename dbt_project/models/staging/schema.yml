@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_games
+    columns:
+      - name: appid
+        tests:
+          - not_null
+      - name: name
+        tests:
+          - not_null
+      - name: concurrent_players
+        tests:
+          - not_null
+      - name: fetched_at
+        tests:
+          - not_null

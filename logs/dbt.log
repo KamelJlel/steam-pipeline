@@ -1,0 +1,45 @@
+[0m01:11:54.284174 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254240AF3A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002542634FD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002542634FB50>]}
+
+
+============================== 01:11:54.288170 | ff43bd0c-aed0-40a0-abd5-d910f40ca267 ==============================
+[0m01:11:54.288170 [info ] [MainThread]: Running with dbt=1.10.20
+[0m01:11:54.289171 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'fail_fast': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt init dbt_project', 'target_path': 'None', 'version_check': 'True', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'log_path': 'logs', 'partial_parse': 'True', 'warn_error': 'None', 'write_json': 'True', 'log_format': 'default', 'introspect': 'True', 'no_print': 'None', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\TRIEDENT\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m01:11:54.308171 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\TRIEDENT\.dbt
+[0m01:11:54.311171 [debug] [MainThread]: Starter project path: C:\Users\TRIEDENT\steam-pipeline\venv\lib\site-packages\dbt\include\starter_project
+[0m01:11:54.372171 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m01:11:54.373172 [info ] [MainThread]: Setting up your profile.
+[0m01:12:00.866973 [info ] [MainThread]: Profile dbt_project written to C:\Users\TRIEDENT\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m01:12:00.867440 [debug] [MainThread]: Command `dbt init` succeeded at 01:12:00.867440 after 6.66 seconds
+[0m01:12:00.868476 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254240AF3A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025426440B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002542634F730>]}
+[0m01:12:00.869475 [debug] [MainThread]: Flushing usage events
+[0m01:12:01.772713 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:22:13.580499 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001944437F340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001944563F3A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001944563F190>]}
+
+
+============================== 11:22:13.585385 | d619cf2a-08a4-4cd6-9a9c-492ba605f874 ==============================
+[0m11:22:13.585385 [info ] [MainThread]: Running with dbt=1.10.20
+[0m11:22:13.586390 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'debug': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'invocation_command': 'dbt run', 'log_format': 'default', 'version_check': 'True', 'empty': 'False', 'printer_width': '80', 'partial_parse': 'True', 'introspect': 'True', 'quiet': 'False', 'warn_error': 'None', 'write_json': 'True', 'no_print': 'None', 'target_path': 'None', 'log_path': 'logs', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\TRIEDENT\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m11:22:13.586390 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\TRIEDENT\steam-pipeline\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m11:22:13.587390 [debug] [MainThread]: Command `dbt run` failed at 11:22:13.587390 after 0.11 seconds
+[0m11:22:13.588390 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001944437F340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001944563F190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001944563F460>]}
+[0m11:22:13.589389 [debug] [MainThread]: Flushing usage events
+[0m11:22:14.523354 [debug] [MainThread]: An error was encountered while trying to flush usage events
